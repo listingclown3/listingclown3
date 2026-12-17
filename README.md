@@ -5,7 +5,7 @@
 <h1 align="center">Christopher C. Luk</h1>
 
 <p align="center">
-  Founder, founding engineer, and full-stack builder currently building inphox and practical software for complex physical-world businesses.
+  inphox founder, for practical software that brings actual value to businesses.
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 
 ### inphox
 
-I am currently building inphox: practical device intelligence infrastructure for the used-electronics industry, covering diagnostics, cosmetic grading, compliance, market intelligence, inventory, and operations.
+I am currently building inphox: practical device intelligence infrastructure and solutions for the used-electronics industry, covering diagnostics, cosmetic grading, compliance, market intelligence, inventory, and operations.
 
 <a href="https://inphox.net">Visit inphox</a> · <a href="https://autograding.inphox.net">Explore AutoGrade</a>
 
